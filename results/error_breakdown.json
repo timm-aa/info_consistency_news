@@ -1,0 +1,71 @@
+{
+  "by_entity_type": {
+    "geography": {
+      "tp": 3539,
+      "fn": 10716,
+      "fp": 1813,
+      "loss_rate": 0.7517362329007365,
+      "hallucination_rate": 0.3387518684603886
+    },
+    "product_fine": {
+      "tp": 5532,
+      "fn": 26466,
+      "fp": 13010,
+      "loss_rate": 0.8271141946371648,
+      "hallucination_rate": 0.7016503074102038
+    },
+    "product_coarse": {
+      "tp": 3741,
+      "fn": 9010,
+      "fp": 85,
+      "loss_rate": 0.7066112461767704,
+      "hallucination_rate": 0.022216414009409303
+    },
+    "measure": {
+      "tp": 869,
+      "fn": 1070,
+      "fp": 247,
+      "loss_rate": 0.5518308406395049,
+      "hallucination_rate": 0.22132616487455198
+    }
+  },
+  "by_pair": {
+    "en_orig": {
+      "exact_macro_f1": 0.513,
+      "generalized_macro_f1": 0.5154,
+      "ces": 0.186,
+      "generalized_count": 0.0909
+    },
+    "ru_en": {
+      "exact_macro_f1": 0.5642,
+      "generalized_macro_f1": 0.5744,
+      "ces": 0.447,
+      "generalized_count": 0.186
+    },
+    "ru_orig": {
+      "exact_macro_f1": 0.4971,
+      "generalized_macro_f1": 0.4971,
+      "ces": 0.1979,
+      "generalized_count": 0.0
+    },
+    "text_en": {
+      "exact_macro_f1": 0.3694,
+      "generalized_macro_f1": 0.3831,
+      "ces": 0.2412,
+      "generalized_count": 0.4161
+    },
+    "text_orig": {
+      "exact_macro_f1": 0.3544,
+      "generalized_macro_f1": 0.3544,
+      "ces": 0.1744,
+      "generalized_count": 0.0
+    },
+    "text_ru": {
+      "exact_macro_f1": 0.3659,
+      "generalized_macro_f1": 0.3686,
+      "ces": 0.1976,
+      "generalized_count": 0.1477
+    }
+  },
+  "total_records": 3023
+}

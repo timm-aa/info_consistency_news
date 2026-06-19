@@ -1,0 +1,172 @@
+entity_types:
+  - geography
+  - product_fine
+  - product_coarse
+  - measure
+
+weights:
+  geography: 2.0
+  measure: 2.0
+  product_fine: 1.0
+  product_coarse: 0.5
+
+comparison_pairs:
+  - id: text_ru
+    source_field: text
+    target_field: summary_ru
+    source_entity_origin: text
+  - id: text_en
+    source_field: text
+    target_field: summary_en
+    source_entity_origin: text
+  - id: text_orig
+    source_field: text
+    target_field: summary_orig_lang
+    source_entity_origin: text
+  - id: ru_en
+    source_field: summary_ru
+    target_field: summary_en
+    source_entity_origin: summary
+  - id: ru_orig
+    source_field: summary_ru
+    target_field: summary_orig_lang
+    source_entity_origin: summary
+  - id: en_orig
+    source_field: summary_en
+    target_field: summary_orig_lang
+    source_entity_origin: summary
+
+fuzzy_match_threshold: 0.85
+
+generalized_product_groups:
+  grain:
+    - wheat
+    - corn
+    - barley
+    - rye
+    - oats
+    - rice
+    - пшеница
+    - кукуруза
+    - ячмень
+    - зерно
+    - grain
+  metals:
+    - steel
+    - iron
+    - aluminum
+    - copper
+    - nickel
+    - сталь
+    - чугун
+    - алюминий
+    - металл
+    - metals
+  energy:
+    - oil
+    - gas
+    - lng
+    - coal
+    - нефть
+    - газ
+    - уголь
+    - energy
+  agriculture:
+    - agricultural products
+    - farm products
+    - сельхозпродукция
+    - агропродукция
+    - продовольствие
+
+manual_geography:
+  Russia:
+    - Россия
+    - Russian Federation
+    - RF
+    - российск
+  China:
+    - Китай
+    - Chinese
+    - китайск
+  United States:
+    - USA
+    - US
+    - U.S.
+    - США
+    - Washington
+    - American
+    - американск
+  European Union:
+    - EU
+    - ЕС
+    - European Union
+    - Union européenne
+    - европейск
+  Ukraine:
+    - Украина
+    - Ukrainian
+    - Киев
+    - Kyiv
+    - украинск
+  United Kingdom:
+    - UK
+    - U.K.
+    - Великобритания
+    - Britain
+    - British
+    - London
+    - британск
+  India:
+    - Индия
+    - Indian
+    - индийск
+  Japan:
+    - Япония
+    - Japanese
+    - японск
+  Brazil:
+    - Бразилия
+    - Brazilian
+    - бразильск
+  Kazakhstan:
+    - Казахстан
+    - Kazakh
+  Turkey:
+    - Турция
+    - Turkish
+    - турецк
+  Iran:
+    - Иран
+    - Iranian
+    - иранск
+  Germany:
+    - Германия
+    - German
+    - немецк
+  France:
+    - Франция
+    - French
+    - французск
+  South Korea:
+    - Республика Корея
+    - South Korea
+    - Korean
+    - корейск
+  Canada:
+    - Канада
+    - Canadian
+    - канадск
+  UAE:
+    - ОАЭ
+    - United Arab Emirates
+    - Emirates
+  Vietnam:
+    - Вьетнам
+    - Vietnamese
+  Estonia:
+    - Эстония
+    - Estonian
+    - эстонск
+  Kuwait:
+    - Кувейт
+    - Kuwaiti

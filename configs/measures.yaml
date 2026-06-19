@@ -1,0 +1,70 @@
+# Regex patterns grouped by canonical measure label.
+# Patterns are case-insensitive; use word boundaries where possible.
+
+patterns:
+  sanctions:
+    - санкци
+    - sanction
+    - embargo
+    - эмбарго
+  import_restriction:
+    - import restriction
+    - import ban
+    - import limit
+    - ограничени[ея]\s+импорт
+    - запрет\s+импорт
+    - import\s+ban
+  export_restriction:
+    - export restriction
+    - export ban
+    - export limit
+    - ограничени[ея]\s+экспорт
+    - запрет\s+экспорт
+  tariff:
+    - tariff
+    - customs duty
+    - пошлин
+    - таможенн
+  quota:
+    - quota
+    - квот
+  subsidy:
+    - subsid
+    - субсид
+    - grant program
+  investment:
+    - invest
+    - инвестиц
+    - capital injection
+  anti_dumping:
+    - anti[- ]dumping
+    - антидемпинг
+  trade_agreement:
+    - trade agreement
+    - free trade
+    - торгов.*соглашен
+    - зон.*свободной\s+торгов
+  licensing:
+    - licensing
+    - license requirement
+    - лицензирован
+  approval:
+    - approv
+    - одобрил
+    - одобрен
+    - cleared sale
+  ban:
+    - ban
+    - запрет
+    - prohibition
+  market_access:
+    - market access
+    - доступ\s+на\s+рынок
+
+semantic_equivalence:
+  import_ban:
+    - import_restriction
+    - ban
+  export_ban:
+    - export_restriction
+    - ban

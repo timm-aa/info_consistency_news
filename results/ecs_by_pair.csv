@@ -1,0 +1,7 @@
+pair_id,exact_macro_f1,generalized_macro_f1,ces,ces_generalized,generalized_count
+en_orig,0.513,0.5154,0.186,0.1895,0.0909
+ru_en,0.5642,0.5744,0.447,0.481,0.186
+ru_orig,0.4971,0.4971,0.1979,0.1979,0.0
+text_en,0.3694,0.3831,0.2412,0.2586,0.4161
+text_orig,0.3544,0.3544,0.1744,0.1744,0.0
+text_ru,0.3659,0.3686,0.1976,0.2009,0.1477
